@@ -9,6 +9,11 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="トイレ記録" />
     <meta name="mobile-web-app-capable" content="yes" />
+    <!-- PCブラウザのタブ・Android用 -->
+    <link rel="icon" type="image/png" href="toilet.png">
+    <!-- iPhone / iPadのホーム画面用 -->
+    <link rel="apple-touch-icon" href="toilet.png">
+    <link rel="manifest" href="toilet-manifest.json">
     <title>トイレ記録</title>
     <style>
       * {
@@ -23,7 +28,7 @@
       }
       iframe {
         width: 100%;
-        height: calc(100% + 40px);
+        height: calc(100% + 0px);
         margin-top: 0px;
         border: none;
       }
